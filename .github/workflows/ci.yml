@@ -18,7 +18,7 @@ jobs:
       matrix:
         cc: [gcc, clang]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: make CC=${{ matrix.cc }}
       - name: it starts and prints its usage
         run: |
@@ -34,7 +34,7 @@ jobs:
     runs-on: ubuntu-latest
     needs: host
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: make
       - name: spike recipe (Headscale + a Tailscale peer in Docker)
         run: HOST="$(hostname -I | awk '{print $1}')" sh spike/run.sh
@@ -45,7 +45,7 @@ jobs:
     runs-on: ubuntu-latest
     container: ghcr.io/phorepoc/base:latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: "crypto, WireGuard, DISCO and map code, without the POSIX platform layer"
         run: |
           set -e
