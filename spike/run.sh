@@ -5,7 +5,7 @@
 # S0/S1 spike recipe, run on a Linux box with Docker. HOST = that box's LAN IP.
 # Every container is capped (--cpus 1 --memory 1g).
 set -e
-HOST=${HOST:?set HOST to this box's IP}
+HOST=${HOST:?set HOST to the LAN IP of this machine}
 HS=${HS:-headscale/headscale:v0.29.5}
 mkdir -p hs/config hs/data
 sed "s/__HOST__/$HOST/g" "$(dirname "$0")/headscale-config.yaml" > hs/config/config.yaml
