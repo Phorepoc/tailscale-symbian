@@ -1,0 +1,17 @@
+Phorepoc tailscale-symbian (phetaild, socksget) -- licence notice and source offer
+
+This package contains phetaild and socksget, Phorepoc code under the GNU Affero General Public License, version 3 only
+(AGPL-3.0-only, installed as LICENSE.txt), with the additional terms in ADDITIONAL-TERMS.md. They are built together
+with the following libraries (their licence texts are installed with this package in \resource\tailscale-symbian\):
+
+  mbedTLS 3.6.7 (Apache-2.0 OR GPL-2.0-or-later; used under Apache-2.0), fetched unmodified at build time
+    https://github.com/Mbed-TLS/mbedtls/releases/download/mbedtls-3.6.7/mbedtls-3.6.7.tar.bz2
+    SHA-256 a7e8bcbec0e6f761b4af24f25677626b35f762f68eef79c08677a363212d11f6
+  lwIP 2.2.0 (BSD-3-Clause), monocypher 4.0.2 (BSD-2-Clause or CC0-1.0), BLAKE2s reference code (CC0-1.0),
+  jsmn (MIT), TweetNaCl (public domain): in vendor/ of the repository, unmodified.
+
+The Corresponding Source of this package is public:
+  https://github.com/Phorepoc/tailscale-symbian   (the release tag of this package)
+with the toolchain images and build tools in https://github.com/Phorepoc/toolchain and https://github.com/Phorepoc/pdk.
+
+Tailscale is a trademark of its owner; Phorepoc is not affiliated with it.

@@ -1,0 +1,1 @@
+Joins your Headscale tailnet and gives apps a SOCKS5 proxy to reach your own machines, over WireGuard and DERP
